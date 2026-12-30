@@ -1,5 +1,8 @@
 <div align="center">
 
+  <!-- Header Banner with Name -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:1e1b4b&height=200&section=header&text=Nitin%20Saini&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20DevOps&descAlignY=62&descSize=18" width="100%" alt="Nitin Saini Banner"/>
+
   <!-- Typing SVG Animation -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Java+%26+Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Solutions;Always+Learning+New+Technologies" alt="Typing SVG" />
 
@@ -15,6 +18,7 @@
   <img src="https://img.shields.io/badge/Open%20to-Work-2ea043?style=for-the-badge" alt="Open to Work" />
 
 </div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -131,6 +135,6 @@ June 2026 – July 2026
 
 ### Learn continuously. Build consistently. Improve every day.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:172554&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:0e7490,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave"/>
 
 </div>
