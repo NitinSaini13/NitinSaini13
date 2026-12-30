@@ -1,7 +1,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:172554&height=200&section=header&text=Nitin%20Saini&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descAlignY=58&descSize=17" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Java+%26+Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Solutions;Always+Learning+New+Technologies" alt="Typing SVG" />
 
