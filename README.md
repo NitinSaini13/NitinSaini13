@@ -4,9 +4,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Java+%26+Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Solutions;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitinSaini13)
-![Open to Work](https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge)
-
+<!-- Badges -->
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/NitinSaini13">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Work-2ea043?style=for-the-badge" alt="Open to Work"/>
 </div>
 
 ---
