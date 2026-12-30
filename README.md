@@ -1,23 +1,12 @@
+
 <div align="center">
 
-  <!-- Animated Wave Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:1e1b4b&height=210&section=header&text=Nitin%20Saini&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20DevOps&descAlignY=62&descSize=19" width="100%" alt="Nitin Saini Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:172554&height=200&section=header&text=Nitin%20Saini&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descAlignY=58&descSize=17" width="100%"/>
 
-  <!-- Typing SVG Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%F0%9F%92%BB;Automation+%26+RPA+Builder+%E2%9A%99%EF%B8%8F;DevOps+%26+CI%2FCD+Enthusiast+%F0%9F%9A%80;Building+Solutions.+Learning+Every+Day." alt="Typing SVG" />
-  </a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Java+%26+Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Solutions;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-  <br/>
-
-  <!-- Badges -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/NitinSaini13">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Work-2ea043?style=for-the-badge" alt="Open to Work"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitinSaini13)
+![Open to Work](https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge)
 
 </div>
 
@@ -120,66 +109,17 @@ June 2026 – July 2026
 ---
 
 ## 📊 GitHub Stats
+
 <div align="center">
 
-  <!-- Animated Wave Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:1e1b4b&height=210&section=header&text=Nitin%20Saini&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20DevOps&descAlignY=62&descSize=19" width="100%" alt="Nitin Saini Banner"/>
+<img src="https://github-readme-stats.vercel.app/api?username=NitinSaini13&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
 
-  <!-- Typing SVG Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%F0%9F%92%BB;Automation+%26+RPA+Builder+%E2%9A%99%EF%B8%8F;DevOps+%26+CI%2FCD+Enthusiast+%F0%9F%9A%80;Building+Solutions.+Learning+Every+Day." alt="Typing SVG" />
-  </a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitinSaini13&layout=compact&theme=tokyonight&hide_border=true" width="38%" />
 
-  <br/>
-
-  <!-- Profile Badges -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/NitinSaini13">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Work-2ea043?style=for-the-badge" alt="Open to Work"/>
+<img src="https://streak-stats.demolab.com?user=NitinSaini13&theme=tokyonight&hide_border=true" width="65%" />
 
 </div>
 
-<br/>
-
-### ⚡ About Me
-- 💻 MCA student & developer focused on **Java**, **Web Development**, and **Software Testing**
-- ⚙️ Building workflow automations and bots with **UiPath Studio**
-- 🚀 Exploring **DevOps**, **CI/CD**, and scalable engineering practices
-- 🎯 Always solving problems and improving one commit at a time
-
-<br/>
-
-### 🛠️ Tech Stack & Tools
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</div>
-
-<br/>
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NitinSaini13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8" alt="Nitin's GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitinSaini13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top Languages"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:0e7490,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave"/>
-</div>
 ---
 
 <div align="center">
