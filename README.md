@@ -23,8 +23,6 @@
 
 ---
 
----
-
 ## 👨‍💻 About Me
 
 - 🎓 Final-year MCA student at KIET Deemed to be University.
