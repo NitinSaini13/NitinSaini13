@@ -1,13 +1,23 @@
-
 <div align="center">
 
-<img src="https://res.cloudinary.com/wkrlihjn/image/upload/v1798630677/banner.png.png" alt="Nitin Saini - Developer and Cloud & DevOps Enthusiast" width="100%" />
+  <!-- Animated Wave Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:1e1b4b&height=210&section=header&text=Nitin%20Saini&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Automation%20%E2%80%A2%20DevOps&descAlignY=62&descSize=19" width="100%" alt="Nitin Saini Banner"/>
 
-<h3>Building Solutions. Learning Every Day.</h3>
+  <!-- Typing SVG Animation -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer+%F0%9F%92%BB;Automation+%26+RPA+Builder+%E2%9A%99%EF%B8%8F;DevOps+%26+CI%2FCD+Enthusiast+%F0%9F%9A%80;Building+Solutions.+Learning+Every+Day." alt="Typing SVG" />
+  </a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitinSaini13)
-![Open to Work](https://img.shields.io/badge/Open_to_Work-166534?style=for-the-badge)
+  <br/>
+
+  <!-- Badges -->
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/NitinSaini13">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Work-2ea043?style=for-the-badge" alt="Open to Work"/>
 
 </div>
 
