@@ -1,14 +1,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:172554&height=200&section=header&text=Nitin%20Saini&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://res.cloudinary.com/wkrlihjn/image/upload/v1798630677/banner.png.png" alt="Nitin Saini - Developer and Cloud & DevOps Enthusiast" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Java+%26+Full+Stack+Developer;Cloud+%26+DevOps+Enthusiast;Building+Real+World+Solutions;Always+Learning+New+Technologies" alt="Typing SVG" />
+<h3>Building Solutions. Learning Every Day.</h3>
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitinSaini13)
-![Open to Work](https://img.shields.io/badge/Open%20to-Work-success?style=for-the-badge)
+![Open to Work](https://img.shields.io/badge/Open_to_Work-166534?style=for-the-badge)
 
 </div>
+
+---
 
 ---
 
